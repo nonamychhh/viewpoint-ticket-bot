@@ -1,3 +1,3 @@
 ﻿# viewpoint-ticket-bot
 
-This code is a ticket bot that is used by [Viewpoint Minecraft server](https://viewp.ru) staff to get and reply to any sort of requests.
+A prototype of a ticket telegram bot for Minecraft server w/ whitelist
